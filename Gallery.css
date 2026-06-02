@@ -1,0 +1,37 @@
+.main{
+  width: 1520px;
+      height: 1000px;
+/*      background-color:gray;*/
+}
+.main1{
+  width: 450px;
+  height: 300px;
+/*  background-color: yellow;*/
+  margin-left: 40px;
+  margin-top: 30px;
+
+  float: left;
+}
+.main1 img{
+  width: 450px;
+  height: 300px;
+}
+
+.footer{
+      width: 1520px;
+      height: 500px;
+      background-color:black;
+    }
+    .footer1{
+      margin-left: 400px;
+      width: 750px;
+      height: 500px;
+/*      background-color:black;*/
+    }
+    .footer1 img{
+      margin-left: 160px;
+    }
+    .footer1 h5{
+      color: white;
+      text-align: center;
+    }
